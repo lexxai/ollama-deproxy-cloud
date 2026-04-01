@@ -1,0 +1,13 @@
+[project]
+name = "ollama-deproxy-cloud"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "ollama-deproxy>=0.4.2",
+]
+
+[dependency-groups]
+dev = [
+    "fastapi[standard]>=0.135.2",
+    "python-dotenv>=1.2.2",
+]
